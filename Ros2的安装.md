@@ -2,6 +2,7 @@
 1)ROS2安装网址教程 https://index.ros.org/doc/ros2/
 2)电脑系统：Ubuntu18.04  安装最新版本：ROS2 Dashing Diademata
 注意：ROS2安装过程最好在网速较好的环境下进行安装
+
 2.安装步骤
 1)设置区域设置，确保拥有支持UTF-8的语言环境。
 $ sudo locale-gen en_US en_US.UTF-8
